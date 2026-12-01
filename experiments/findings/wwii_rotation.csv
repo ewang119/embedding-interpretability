@@ -1,0 +1,10 @@
+,original,rotated,ratio
+median_avg_precision,0.689,0.68,1.01
+concentration_top10,0.06,0.058,1.03
+stability_top10,0.253,0.256,0.99
+retrain_drop_top10,0.048,0.045,1.07
+retrain_drop_random10,0.0,0.001,0.0
+concentration_top50,0.205,0.206,1.0
+stability_top50,0.343,0.346,0.99
+retrain_drop_top50,0.047,0.038,1.24
+retrain_drop_random50,0.001,0.002,0.5
