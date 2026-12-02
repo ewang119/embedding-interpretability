@@ -1,0 +1,373 @@
+# Candidate Wikipedia pages per anchor. Feed to the chunker with:
+#   python chunk_wikipedia.py --urls-file wikipedia_sources.txt --out out/
+# Group headers are "# [ANCHOR_ID] name"; every other line is a page title.
+# Run check_titles.py first to confirm every title resolves.
+
+# [EFA] Eastern Front attrition and logistics
+Eastern Front (World War II)
+Operation Barbarossa
+Battle of Moscow
+Rasputitsa
+World War II casualties
+Soviet Union in World War II
+
+# [SIE] Siege and encirclement warfare
+Siege of Leningrad
+Battle of Stalingrad
+Battle of Kyiv (1941)
+Battle of Singapore
+Battle of Bataan
+Siege of Tobruk
+Falaise Pocket
+Siege of Budapest
+Ruhr Pocket
+Siege of Sevastopol (1941–1942)
+
+# [PAC] Pacific island and amphibious campaigns
+Pacific War
+Guadalcanal campaign
+Battle of Tarawa
+Battle of Iwo Jima
+Battle of Okinawa
+Battle of Saipan
+Battle of Peleliu
+Battle of Kwajalein
+Island hopping
+Battle of Wake Island
+
+# [ATL] Battle of the Atlantic and convoy warfare
+Battle of the Atlantic
+Convoy PQ 17
+Convoy ONS 5
+Operation Drumbeat
+Wolfpack (naval tactic)
+Arctic convoys of World War II
+
+# [BMB] Strategic bombing as an operational campaign
+Strategic bombing during World War II
+The Blitz
+Bombing of Dresden in World War II
+Bombing of Hamburg in World War II
+Bombing of Tokyo in World War II
+Combined Bomber Offensive
+Schweinfurt–Regensburg mission
+United States Strategic Bombing Survey
+
+# [DDY] D-Day and the Normandy landings
+Normandy landings
+Operation Overlord
+Operation Neptune
+Operation Fortitude
+Operation Bodyguard
+Omaha Beach
+Atlantic Wall
+
+# [APP] Appeasement of Germany in the 1930s
+Appeasement
+Remilitarization of the Rhineland
+Anschluss
+Hossbach Memorandum
+Anglo-German Naval Agreement
+Stresa Front
+
+# [MUN] Munich Agreement and Czechoslovakia
+Munich Agreement
+Sudetenland
+Sudeten German Party
+Edvard Beneš
+Neville Chamberlain
+German occupation of Czechoslovakia
+Protectorate of Bohemia and Moravia
+
+# [NSP] Nazi-Soviet Pact (Molotov-Ribbentrop Pact) and its fallout
+Molotov–Ribbentrop Pact
+Soviet invasion of Poland
+Winter War
+Soviet occupation of the Baltic states (1940)
+German–Soviet Treaty of Friendship, Cooperation and Demarcation
+
+# [USN] US shift from neutrality to intervention
+Neutrality Acts of the 1930s
+Lend-Lease
+Destroyers for Bases Agreement
+America First Committee
+Atlantic Charter
+Attack on Pearl Harbor
+Quarantine Speech
+Nye Committee
+
+# [JEX] Japanese expansionism and the road to the Pacific war
+Empire of Japan
+Mukden Incident
+Japanese invasion of Manchuria
+Second Sino-Japanese War
+Battles of Khalkhin Gol
+Japanese invasion of French Indochina
+Greater East Asia Co-Prosperity Sphere
+Tripartite Pact
+
+# [ACD] Allied coalition diplomacy (Tehran, Yalta)
+Tehran Conference
+Yalta Conference
+Casablanca Conference
+Cairo Conference
+Arcadia Conference
+Joseph Stilwell
+Free France
+Tolstoy Conference
+
+# [PWS] Postwar settlement planning
+Bretton Woods Conference
+Dumbarton Oaks Conference
+Potsdam Conference
+United Nations Conference on International Organization
+Potsdam Declaration
+Morgenthau Plan
+European Advisory Commission
+Allied-occupied Germany
+Occupation of Japan
+
+# [PJW] Persecution of Jews before the war
+Nuremberg Laws
+Kristallnacht
+Évian Conference
+Stab-in-the-back myth
+The International Jew
+Battle of Cable Street
+Kindertransport
+Antisemitism in the United States
+
+# [HOL] The Holocaust and extermination camps
+The Holocaust
+Auschwitz concentration camp
+Treblinka extermination camp
+Sobibor extermination camp
+Wannsee Conference
+Einsatzgruppen
+Babi Yar
+Dachau concentration camp
+Warsaw Ghetto
+Operation Reinhard
+Nazi human experimentation
+
+# [OCC] Occupation policy and civilian reprisals
+Occupation of Poland (1939–1945)
+General Government
+Vichy France
+Nanjing Massacre
+Sook Ching
+Comfort women
+Lidice
+Oradour-sur-Glane massacre
+Hunger Plan
+
+# [COL] Collaboration vs. resistance in occupied Europe
+French Resistance
+Warsaw Uprising
+Warsaw Ghetto Uprising
+Home Army
+Polish contribution to World War II
+Yugoslav Partisans
+Chetniks
+Norwegian resistance movement
+Vidkun Quisling
+Philippe Pétain
+
+# [POW] Treatment of prisoners of war
+Prisoner of war
+Katyn massacre
+Bataan Death March
+Burma Railway
+Commando Order
+Commissar Order
+Stalag Luft III murders
+Yakov Dzhugashvili
+
+# [FLB] Forced labor
+Forced labour under German rule during World War II
+Ostarbeiter
+Service du travail obligatoire
+Mittelbau-Dora
+Gulag
+Rōmusha
+Organisation Todt
+Fritz Sauckel
+
+# [WCP] War crimes prosecution (Nuremberg, Tokyo)
+Nuremberg trials
+Subsequent Nuremberg trials
+Doctors' trial
+IG Farben Trial
+Belsen trial
+International Military Tribunal for the Far East
+Tomoyuki Yamashita
+Adolf Eichmann
+Josef Mengele
+Command responsibility
+
+# [MOB] Mobilization of industry for war production
+Military production during World War II
+Arsenal of Democracy
+Economy of Nazi Germany
+Albert Speer
+War Production Board
+Home front during World War II
+Economy of the Soviet Union
+
+# [LND] Lend-Lease and allied supply
+Lend-Lease
+Persian Corridor
+ALSIB
+Northwest Staging Route
+Arctic convoys of World War II
+
+# [BLK] Blockade and resource scarcity
+Blockade of Germany (1939–1945)
+Economic warfare
+Operation Starvation
+Ministry of Economic Warfare
+
+# [EXP] Axis exploitation of occupied economies
+Nazi plunder
+Generalplan Ost
+Japanese occupation of the Dutch East Indies
+Economic history of World War II
+
+# [OIL] Oil and fuel constraints on operations
+Oil campaign of World War II
+Operation Tidal Wave
+Case Blue
+Synthetic fuel
+
+# [AIR] Aircraft and shipbuilding output
+Liberty ship
+Willow Run
+Henry J. Kaiser
+Victory ship
+Escort carrier
+
+# [CHR] Churchill's rhetoric and public morale
+Blood, toil, tears and sweat
+We shall fight on the beaches
+This was their finest hour
+Winston Churchill
+
+# [HIT] Hitler's interference in military command
+Adolf Hitler
+Franz Halder
+Oberkommando der Wehrmacht
+Heinz Guderian
+
+# [ACC] Allied command coordination
+Combined Chiefs of Staff
+Supreme Headquarters Allied Expeditionary Force
+Dwight D. Eisenhower
+American-British-Dutch-Australian Command
+South East Asia Command
+Joint Chiefs of Staff
+
+# [STP] Stalin's purges and the Red Army
+Great Purge
+Case of Trotskyist Anti-Soviet Military Organization
+Mikhail Tukhachevsky
+Red Army
+
+# [COD] Codebreaking (Enigma, Ultra)
+Cryptanalysis of the Enigma
+Ultra (cryptography)
+Bletchley Park
+Alan Turing
+Marian Rejewski
+Bombe
+Purple (cipher machine)
+Magic (cryptography)
+
+# [INT] Intelligence shaping operational decisions
+Battle of Midway
+Ultra (cryptography)
+Station HYPO
+
+# [ESP] Espionage and deception operations
+Double-Cross System
+Operation Mincemeat
+Juan Pujol García
+Richard Sorge
+Red Orchestra (espionage)
+Special Operations Executive
+Office of Strategic Services
+Ghost Army
+
+# [ATM] Atomic bomb development
+Manhattan Project
+Tube Alloys
+Trinity (nuclear test)
+Atomic bombings of Hiroshima and Nagasaki
+German nuclear weapons program
+Einstein–Szilárd letter
+MAUD Committee
+
+# [RAD] Radar and air defense
+Chain Home
+Cavity magnetron
+Kammhuber Line
+Dowding system
+Proximity fuze
+Window (radar countermeasure)
+History of radar
+
+# [VWP] Rocketry and V-weapons
+V-2 rocket
+V-1 flying bomb
+Peenemünde Army Research Center
+Wernher von Braun
+Operation Crossbow
+Operation Hydra
+
+# [RAT] Rationing and civilian austerity
+Rationing in the United Kingdom
+Rationing in the United States
+Victory garden
+Dig for Victory
+Make Do and Mend
+Utility clothing
+
+# [WOM] Women's wartime labor
+Rosie the Riveter
+Women's Land Army (World War II)
+Women in World War II
+Women Airforce Service Pilots
+Night Witches
+
+# [CIV] Civilian experience of bombing and sheltering
+Air raid shelter
+Anderson shelter
+Blackout (wartime)
+Operation Pied Piper
+Flak tower
+
+# [PRP] Propaganda and information control
+Propaganda in Nazi Germany
+Joseph Goebbels
+Ministry of Information (United Kingdom)
+Office of War Information
+Lord Haw-Haw
+Tokyo Rose
+Careless Talk Costs Lives
+
+# [JAI] Japanese American internment
+Internment of Japanese Americans
+Executive Order 9066
+Korematsu v. United States
+Manzanar
+442nd Infantry Regiment (United States)
+Heart Mountain Relocation Center
+Civil Liberties Act of 1988
+War Relocation Authority
+
+# [EVR] Evacuation and refugees
+Evacuations of civilians in Britain during World War II
+Operation Pied Piper
+Flight and expulsion of Germans (1944–1950)
+Dunkirk evacuation
+Displaced person
+United Nations Relief and Rehabilitation Administration
