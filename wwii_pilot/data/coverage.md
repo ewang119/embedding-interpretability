@@ -2,7 +2,7 @@
 
 **1,000 passages × 40 anchors = 40,000 AI draft decisions.** Every anchor has at least 25 draft positives. These counts include unapproved AI judgments; none are human approved yet.
 
-550 new excerpts have exact saved-source matches. 147 imported passages have recovered candidate source links that still need checking; 303 imported passages lack original source links. Ten anchor definitions remain provisional.
+550 new excerpts have exact saved-source matches. 147 imported passages have recovered candidate source links that still need checking; 303 imported passages lack original source links. All 40 anchor definitions are now user-supplied; A31-A40 labels were redone against them on 2026-11-24 and still need human review.
 
 The larger editable planning target is 75 positives per anchor. The dataset is selected for concept coverage, so its positive rates do not estimate natural WWII topic frequencies.
 
@@ -38,13 +38,13 @@ The larger editable planning target is 75 positives per anchor. The dataset is s
 | A28 | Hitler’s interference in military command | 28 | 972 | 0 | 16 | 47 |
 | A29 | Allied command coordination | 25 | 975 | 0 | 5 | 50 |
 | A30 | Stalin’s purges and the Red Army | 31 | 969 | 0 | 18 | 44 |
-| A31 | Codebreaking (Enigma, Ultra) | 28 | 972 | 0 | 26 | 47 |
-| A32 | Espionage and deception operations | 25 | 975 | 0 | 24 | 50 |
-| A33 | Atomic bomb development | 25 | 975 | 0 | 25 | 50 |
-| A34 | Radar and air defense | 27 | 973 | 0 | 23 | 48 |
+| A31 | Codebreaking (Enigma, Ultra) | 27 | 973 | 0 | 26 | 48 |
+| A32 | Espionage and deception operations | 32 | 968 | 0 | 28 | 43 |
+| A33 | Atomic bomb development | 24 | 976 | 0 | 24 | 51 |
+| A34 | Radar and air defense | 24 | 976 | 0 | 24 | 51 |
 | A35 | Rocketry and V-weapons | 25 | 975 | 0 | 24 | 50 |
-| A36 | Rationing and civilian austerity | 35 | 965 | 0 | 33 | 40 |
-| A37 | Women’s wartime labor | 48 | 952 | 0 | 47 | 27 |
-| A38 | Civilian experience of bombing and sheltering | 31 | 969 | 0 | 27 | 44 |
-| A39 | Propaganda and information control | 42 | 958 | 0 | 24 | 33 |
-| A40 | Japanese American internment | 34 | 966 | 0 | 34 | 41 |
+| A36 | Rationing and civilian austerity | 31 | 969 | 0 | 29 | 44 |
+| A37 | Women’s wartime labor | 44 | 956 | 0 | 43 | 31 |
+| A38 | Civilian experience of bombing and sheltering | 18 | 982 | 0 | 17 | 57 |
+| A39 | Propaganda and information control | 5 | 995 | 0 | 4 | 70 |
+| A40 | Japanese American internment | 32 | 968 | 0 | 32 | 43 |

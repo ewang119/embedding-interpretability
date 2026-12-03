@@ -3,7 +3,7 @@
   "target_passages": 1000,
   "remaining_passages": 0,
   "anchors": 40,
-  "provisional_anchor_definitions": 10,
+  "provisional_anchor_definitions": 0,
   "draft_decisions": 40000,
   "human_reviewed_passages": 0,
   "known_source_passages": 697,

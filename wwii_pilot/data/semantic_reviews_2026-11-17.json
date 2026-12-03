@@ -312,8 +312,7 @@
   },
   "a04_09": {
     "positive_anchor_numbers": [
-      4,
-      31
+      4
     ],
     "note": "Decrypted Enigma traffic is explicit. Radar is one item in a longer technology list, so it is not separately a substantial radar focus."
   },
@@ -355,8 +354,7 @@
   },
   "a05_02": {
     "positive_anchor_numbers": [
-      5,
-      38
+      5
     ],
     "note": "Assistant semantic review against all 40 definitions. Positives require substantive coverage; all remaining anchors were judged negative in this AI draft."
   },
@@ -394,8 +392,7 @@
   },
   "a05_08": {
     "positive_anchor_numbers": [
-      5,
-      38
+      5
     ],
     "note": "Assistant semantic review against all 40 definitions. Positives require substantive coverage; all remaining anchors were judged negative in this AI draft."
   },
@@ -414,8 +411,7 @@
   },
   "a05_11": {
     "positive_anchor_numbers": [
-      5,
-      38
+      5
     ],
     "note": "Assistant semantic review against all 40 definitions. Positives require substantive coverage; all remaining anchors were judged negative in this AI draft."
   },
@@ -477,7 +473,8 @@
     "positive_anchor_numbers": [
       6,
       12,
-      17
+      17,
+      32
     ],
     "note": "French Resistance sabotage supports the invasion and BBC coordination; coded signals are not codebreaking."
   },
@@ -781,8 +778,7 @@
   },
   "a10_02": {
     "positive_anchor_numbers": [
-      10,
-      39
+      10
     ],
     "note": "The quarantine speech is both neutrality policy and public persuasion. Propaganda definition is provisional."
   },
@@ -794,8 +790,7 @@
   },
   "a10_04": {
     "positive_anchor_numbers": [
-      10,
-      39
+      10
     ],
     "note": "The campaign assurance is marked as public wartime messaging under the provisional information-control definition; review this broad boundary."
   },
@@ -816,8 +811,7 @@
   },
   "a10_07": {
     "positive_anchor_numbers": [
-      10,
-      39
+      10
     ],
     "note": "Assistant semantic review against all 40 definitions. Positives require substantive coverage; all remaining anchors were judged negative in this AI draft."
   },
@@ -891,8 +885,7 @@
   },
   "a11_05": {
     "positive_anchor_numbers": [
-      11,
-      39
+      11
     ],
     "note": "Assistant semantic review against all 40 definitions. Positives require substantive coverage; all remaining anchors were judged negative in this AI draft."
   },
@@ -1123,8 +1116,7 @@
   },
   "a14_01": {
     "positive_anchor_numbers": [
-      14,
-      39
+      14
     ],
     "note": "Assistant semantic review against all 40 definitions. Positives require substantive coverage; all remaining anchors were judged negative in this AI draft."
   },
@@ -1179,8 +1171,7 @@
   },
   "a14_10": {
     "positive_anchor_numbers": [
-      14,
-      39
+      14
     ],
     "note": "Assistant semantic review against all 40 definitions. Positives require substantive coverage; all remaining anchors were judged negative in this AI draft."
   },
@@ -1192,8 +1183,7 @@
   },
   "a14_12": {
     "positive_anchor_numbers": [
-      14,
-      39
+      14
     ],
     "note": "The prewar-persecution definition expressly includes Ford and the second KKK despite dates preceding 1933."
   },
@@ -1393,8 +1383,7 @@
   "a17_02": {
     "positive_anchor_numbers": [
       12,
-      17,
-      39
+      17
     ],
     "note": "Assistant semantic review against all 40 definitions. Positives require substantive coverage; all remaining anchors were judged negative in this AI draft."
   },
@@ -1409,7 +1398,8 @@
   "a17_04": {
     "positive_anchor_numbers": [
       12,
-      17
+      17,
+      32
     ],
     "note": "Assistant semantic review against all 40 definitions. Positives require substantive coverage; all remaining anchors were judged negative in this AI draft."
   },
@@ -1464,7 +1454,8 @@
   },
   "a17_12": {
     "positive_anchor_numbers": [
-      17
+      17,
+      32
     ],
     "note": "Heavy-water sabotage is resistance; the text does not explain an atomic-weapons-development purpose."
   },
@@ -1534,8 +1525,7 @@
   },
   "a18_09": {
     "positive_anchor_numbers": [
-      18,
-      39
+      18
     ],
     "note": "The Soviet attribution of Katyn to Germany is explicit government disinformation as well as POW treatment; information-control scope is provisional."
   },
@@ -1832,9 +1822,7 @@
     "note": "Assistant semantic review against all 40 definitions. Positives require substantive coverage; all remaining anchors were judged negative in this AI draft."
   },
   "a21_13": {
-    "positive_anchor_numbers": [
-      34
-    ],
+    "positive_anchor_numbers": [],
     "note": "Radar/sonar innovation is described; Enigma encryption alone does not establish codebreaking. This provisional radar label needs review."
   },
   "a21_14": {
@@ -2315,9 +2303,7 @@
     "note": "Assistant semantic review against all 40 definitions. Positives require substantive coverage; all remaining anchors were judged negative in this AI draft."
   },
   "a26_13": {
-    "positive_anchor_numbers": [
-      34
-    ],
+    "positive_anchor_numbers": [],
     "note": "Assistant semantic review against all 40 definitions. Positives require substantive coverage; all remaining anchors were judged negative in this AI draft."
   },
   "a26_14": {
@@ -2325,50 +2311,42 @@
     "note": "A tactical naval air attack is neither aircraft output nor sustained strategic bombing. All-zero labels are intentional."
   },
   "a26_15": {
-    "positive_anchor_numbers": [
-      34
-    ],
+    "positive_anchor_numbers": [],
     "note": "Assistant semantic review against all 40 definitions. Positives require substantive coverage; all remaining anchors were judged negative in this AI draft."
   },
   "a27_01": {
     "positive_anchor_numbers": [
-      27,
-      39
+      27
     ],
     "note": "Assistant semantic review against all 40 definitions. Positives require substantive coverage; all remaining anchors were judged negative in this AI draft."
   },
   "a27_02": {
     "positive_anchor_numbers": [
-      27,
-      39
+      27
     ],
     "note": "Assistant semantic review against all 40 definitions. Positives require substantive coverage; all remaining anchors were judged negative in this AI draft."
   },
   "a27_03": {
     "positive_anchor_numbers": [
-      27,
-      39
+      27
     ],
     "note": "Assistant semantic review against all 40 definitions. Positives require substantive coverage; all remaining anchors were judged negative in this AI draft."
   },
   "a27_04": {
     "positive_anchor_numbers": [
-      27,
-      39
+      27
     ],
     "note": "Assistant semantic review against all 40 definitions. Positives require substantive coverage; all remaining anchors were judged negative in this AI draft."
   },
   "a27_05": {
     "positive_anchor_numbers": [
-      27,
-      39
+      27
     ],
     "note": "Assistant semantic review against all 40 definitions. Positives require substantive coverage; all remaining anchors were judged negative in this AI draft."
   },
   "a27_06": {
     "positive_anchor_numbers": [
-      27,
-      39
+      27
     ],
     "note": "Assistant semantic review against all 40 definitions. Positives require substantive coverage; all remaining anchors were judged negative in this AI draft."
   },
@@ -2387,8 +2365,7 @@
   },
   "a27_09": {
     "positive_anchor_numbers": [
-      27,
-      39
+      27
     ],
     "note": "Assistant semantic review against all 40 definitions. Positives require substantive coverage; all remaining anchors were judged negative in this AI draft."
   },
@@ -2398,8 +2375,7 @@
   },
   "a27_11": {
     "positive_anchor_numbers": [
-      27,
-      39
+      27
     ],
     "note": "Assistant semantic review against all 40 definitions. Positives require substantive coverage; all remaining anchors were judged negative in this AI draft."
   },
@@ -2423,9 +2399,7 @@
     "note": "Assistant semantic review against all 40 definitions. Positives require substantive coverage; all remaining anchors were judged negative in this AI draft."
   },
   "a27_15": {
-    "positive_anchor_numbers": [
-      34
-    ],
+    "positive_anchor_numbers": [],
     "note": "Assistant semantic review against all 40 definitions. Positives require substantive coverage; all remaining anchors were judged negative in this AI draft."
   },
   "a28_01": {

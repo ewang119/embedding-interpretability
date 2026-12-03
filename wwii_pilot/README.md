@@ -4,7 +4,7 @@ Everything for this pilot lives in `wwii_pilot/`, separate from the older collec
 
 This is one shared pool, with a separate yes/no judgment for every passage–anchor pair. Labels are multi-label: one passage may support several anchors. The original 12-positive/3-negative collection buckets are retained as provenance, not copied into all other columns as negatives.
 
-`data/anchors.json` contains **40** anchors. The optional 41st anchor, **Evacuation and refugees**, is excluded. The first 30 definitions come from the supplied notes; the final 10 are explicitly marked provisional. Labels made with provisional definitions need another review after those definitions are finalized.
+`data/anchors.json` contains **40** anchors. The optional 41st anchor, **Evacuation and refugees**, is excluded. The first 30 definitions come from the supplied notes; the final 10 (A31-A40) were provisional until 2026-11-24, when they were replaced with the user-written definitions from `notes_4.md` and their draft labels were redone against them.
 
 ## Files
 
@@ -53,7 +53,7 @@ New passages contain 2–3 consecutive source sentences, at most 70 words, with 
 
 Retrieval filters discover candidates only. An explicit passage-level review against all 40 definitions determines numeric labels. A source-topic match alone never creates labels for the other anchors. `source_verified` for new collection means the excerpt matched the saved source text; it does not certify every historical claim or replace human label review.
 
-The original supplied pool includes passages whose original source is still missing, and some recovered URLs have not been rechecked. These are visible in the reports. This working pool is **not ready for training** until source problems, provisional definitions, and draft labels are reviewed. No split is assigned: the eventual 80/20 split must keep whole source works and overlapping passages together, rather than randomly splitting rows.
+The original supplied pool includes passages whose original source is still missing, and some recovered URLs have not been rechecked. These are visible in the reports. This working pool is **not ready for training** until source problems and draft labels are reviewed. No split is assigned: the eventual 80/20 split must keep whole source works and overlapping passages together, rather than randomly splitting rows.
 
 ## Checks
 
