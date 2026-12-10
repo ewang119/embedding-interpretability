@@ -51,6 +51,9 @@ def main(argv=None):
     ap.add_argument("--findings", default="experiments/findings")
     ap.add_argument("--ks", type=int, nargs="+", default=(10, 50))
     ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--meta", help="optional meta.csv (source_id / split), passed through to probe.run")
+    ap.add_argument("--n-random", type=int, default=10)
+    ap.add_argument("--name", default="rotation_control", help="findings file name (without .csv)")
     args = ap.parse_args(argv)
     data, out = Path(args.data), Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
@@ -58,8 +61,10 @@ def main(argv=None):
     X = np.load(data / "embeddings.npy")
     np.save(out / "rotated.npy", (X @ random_rotation(X.shape[1], args.seed)).astype(np.float32))
 
-    common = ["--labels", str(data / "labels.csv"), "--ablation", "retrain", "--n-random", "10",
+    common = ["--labels", str(data / "labels.csv"), "--ablation", "retrain", "--n-random", str(args.n_random),
               "--ks", *map(str, args.ks), "--seed", str(args.seed)]
+    if args.meta:
+        common += ["--meta", args.meta]
     run_probe(["--embeddings", str(data / "embeddings.npy"), "--out", str(out / "original"), *common])
     run_probe(["--embeddings", str(out / "rotated.npy"), "--out", str(out / "rotated"), *common])
 
@@ -70,7 +75,7 @@ def main(argv=None):
     table["note"] = ""
     for k in args.ks:
         table.loc[f"concentration_top{k}", "note"] = f"even spread = {k / d:.3f}"
-    table.to_csv(Path(args.findings) / "rotation_control.csv")
+    table.to_csv(Path(args.findings) / f"{args.name}.csv")
     print(table.to_string())
     (out / "summary.json").write_text(json.dumps(table.to_dict(), indent=1))
 

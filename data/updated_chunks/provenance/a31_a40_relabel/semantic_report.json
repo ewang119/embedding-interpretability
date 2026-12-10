@@ -1,0 +1,20 @@
+{
+  "completed": 10698,
+  "requested": 10698,
+  "model": "gpt-5-mini-2025-08-07",
+  "anchor_sha256": "ab9687df2067a7aefb14020cba15419ec8e1fc849295d43940b0c15b0b47cd30",
+  "candidate_sha256": "5a550180a80c16566d3d0414f4ecb6dbd7fd80fdbf497e3e634e7b0f1e93dcf5",
+  "prompt_version": 5,
+  "all_requested_complete": true,
+  "usable": 10693,
+  "needs_judgment_review": 92,
+  "budget": {
+    "budget_usd": 4.5,
+    "accounted_usd": 2.106271,
+    "reported_usage_usd": 1.918343,
+    "requests": 341,
+    "unsettled_requests_at_reserved_maximum": 8,
+    "note": "Task token-cost accounting; not an account-wide billing statement."
+  },
+  "stopped_reason": null
+}

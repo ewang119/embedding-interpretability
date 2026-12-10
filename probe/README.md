@@ -30,6 +30,9 @@ takes about a minute on a laptop CPU.
    passages from one source go to the same split, so a model can't score
    well just by recognizing an article it saw in training. A full `split`
    column is used as given (and rejected if a source spans two splits).
+   If a `source_id` column is supplied, every row must have a nonblank value.
+   A partially filled `split` column is also rejected, so incomplete metadata
+   cannot silently change the intended split.
 2. **Standardize** each position using train-set mean and std. Needed so weight
    sizes can be compared across positions, and it means "zero out a position"
    is the same as "set it to its average" (mean ablation).
@@ -79,6 +82,37 @@ probe still ranks chunks correctly, which would make F1 drops misleading.
 | `split.json`, `label_counts.csv` | which chunk went where, positives per split |
 
 ## From WWII passages to a run
+
+The 1,000-passage pilot lives in `wwii_pilot/data/`. Its review CSV includes
+metadata columns and cannot be passed directly as `--labels`. Export a training
+bundle first:
+
+```bash
+python3 -m wwii_pilot.export_training --out results/wwii_pilot_draft \
+    --allow-ai-drafts --known-sources-only
+```
+
+This explicitly uses draft `working_labels` and excludes passages without source
+IDs/URLs. The current result contains 697 passages, with all exclusions and
+limitations recorded in `export.json`. The exporter defaults to approved
+`labels` when `--allow-ai-drafts` is absent. See `wwii_pilot/README.md` for
+reviewed/verified subsets and full commands. The current pilot has no human-
+approved rows, 303 missing source IDs, and 10 provisional definitions;
+`notes_4.txt` is empty and does not finalize them.
+
+Embed the exported `texts.csv` in its existing row order, with one fixed model
+and settings. Then pass the exported `labels.csv` and `meta.csv` to `probe.run`.
+The export also includes `split.json` for the baseline and `label_counts.csv`.
+At the default seed/split, 24 anchors in the current known-source subset fail the
+five-test-positive threshold. Such a draft run is exploratory, not a reviewed
+40-anchor evaluation.
+
+The default split is 70/10/20 train/validation/test. This reserves 20% for test
+and divides the other 80% between fitting and tuning. Keep one saved split for
+the probe and bag-of-words baseline; pass `--meta` to keep sources together.
+
+The following commands are for the older three-sentence `validation/data/`
+format, which is separate from the pilot:
 
 ```bash
 python3 -m validation.validate_wwii --anchors validation/data/anchors.json \
