@@ -3,3 +3,4 @@ __pycache__/
 .pytest_cache/
 results/
 experiments/data/
+data/chunks/training/
